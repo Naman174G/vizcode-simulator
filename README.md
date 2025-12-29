@@ -1,16 +1,58 @@
-# React + Vite
+# ⚡ VizCode Simulator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Netlify Status](https://api.netlify.com/api/v1/badges/b5c4-YOUR-ID-HERE/deploy-status) 
+> **Architected by:** GURUTAV  
+> **Live Demo:** [https://vizcode-gurutav.netlify.app](https://vizcode-gurutav.netlify.app)
 
-Currently, two official plugins are available:
+**VizCode Simulator** is a Next-Gen Compiler Visualization Engine designed to bridge the gap between coding and execution. It doesn't just run code; it **narrates** and **visualizes** the internal architecture of a Virtual Machine in real-time.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Project Screenshot](https://via.placeholder.com/800x400?text=Add+Your+Screenshot+Here)
+*(Add a screenshot of your app here later)*
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Key Features
 
-## Expanding the ESLint configuration
+* **🗣️ Voice Feedback Engine:** The compiler speaks! It narrates stack operations (Push/Pop) using the Web Speech API.
+* **🎨 Cyberpunk Glassmorphism UI:** A futuristic interface with neon glows and frosted glass aesthetics.
+* **🌳 AST Visualization:** Real-time Abstract Syntax Tree generation using Mermaid.js with active node highlighting.
+* **⚙️ Virtual Machine Simulation:** Visual Stack Memory that animates data flow.
+* **☁️ Multi-Language Support:** Compiles and runs **Java, Python, C++, and JavaScript** using the Piston API.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend Library:** React.js + Vite
+* **Styling:** CSS3 (Variables, Animations, Glassmorphism)
+* **Logic:** Custom Lexer, Parser & VM implementation (Vanilla JS logic)
+* **Visualization:** Mermaid.js
+* **Backend API:** Piston API (Code Execution)
+
+---
+
+## 📦 How to Run Locally
+
+If you want to run this project on your machine:
+
+1.  **Clone the repository**
+    ```bash
+    git clone [https://github.com/YOUR_USERNAME/vizcode-simulator.git](https://github.com/YOUR_USERNAME/vizcode-simulator.git)
+    ```
+2.  **Install Dependencies**
+    ```bash
+    cd vizcode-simulator
+    npm install
+    ```
+3.  **Start Server**
+    ```bash
+    npm run dev
+    ```
+
+---
+
+## 🤝 Contributing
+
+This is an Open Source project! Feel free to fork, create pull requests, or star the repo if you like it.
+
+**Made with ❤️ and Logic by Gurutav.**
