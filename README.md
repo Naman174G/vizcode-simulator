@@ -2,7 +2,7 @@
 
 ![Netlify Status](https://api.netlify.com/api/v1/badges/b5c4-YOUR-ID-HERE/deploy-status) 
 > **Architected by:** GURUTAV  
-> **Live Demo:** [https://vizcode-gurutav.netlify.app](https://vizcode-gurutav.netlify.app)
+> **Live Demo:** [https://vizcodesimulator.netlify.app](https://vizcodesimulator.netlify.app)
 
 **VizCode Simulator** is a Next-Gen Compiler Visualization Engine designed to bridge the gap between coding and execution. It doesn't just run code; it **narrates** and **visualizes** the internal architecture of a Virtual Machine in real-time.
 
